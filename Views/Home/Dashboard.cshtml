@@ -1,0 +1,128 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<section class="hero bg-dark text-white py-5 mb-5 rounded">
+    <div class="container text-center">
+        <h1 class="display-3 fw-bold mb-3">Welcome Back, Fashionista!</h1>
+        <img src="~/images/giphy.gif" class="banner-gif" alt="Banner" />
+        <p class="lead fs-4">Explore the latest trends, manage your account, and shop with ease.</p>
+    </div>
+</section>
+
+<div class="container">
+    <div class="row g-4">
+
+        <!-- Home -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <a href="@Url.Action("Index", "Home")" class="text-decoration-none">
+                <div class="card text-white h-100 overlay-card">
+                    <img src="~/images/home.jpg" class="card-img" alt="Home" />
+                    <div class="card-img-overlay d-flex flex-column justify-content-end p-4 overlay-gradient">
+                        <h3 class="card-title fw-bold">🏠 Home</h3>
+                        <p class="card-text">Return to the homepage.</p>
+                        <span class="btn btn-light btn-sm mt-2">Go</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Profile -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <a href="@Url.Action("Manage", "Account")" class="text-decoration-none">
+                <div class="card text-white h-100 overlay-card">
+                    <img src="~/images/profile.jpg" class="card-img" alt="Profile" />
+                    <div class="card-img-overlay d-flex flex-column justify-content-end p-4 overlay-gradient">
+                        <h3 class="card-title fw-bold">👤 Profile</h3>
+                        <p class="card-text">View or edit your profile details.</p>
+                        <span class="btn btn-light btn-sm mt-2">Manage</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Orders -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <a href="@Url.Action("Orders", "Account")" class="text-decoration-none">
+                <div class="card text-white h-100 overlay-card">
+                    <img src="~/images/orders.jpg" class="card-img" alt="Orders" />
+                    <div class="card-img-overlay d-flex flex-column justify-content-end p-4 overlay-gradient">
+                        <h3 class="card-title fw-bold">📦 Orders</h3>
+                        <p class="card-text">Track your past orders.</p>
+                        <span class="btn btn-light btn-sm mt-2">View</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Cart -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <a href="@Url.Action("Cart", "Shop")" class="text-decoration-none">
+                <div class="card text-white h-100 overlay-card">
+                    <img src="~/images/cart.jpg" class="card-img" alt="Cart" />
+                    <div class="card-img-overlay d-flex flex-column justify-content-end p-4 overlay-gradient">
+                        <h3 class="card-title fw-bold">🛒 Cart</h3>
+                        <p class="card-text">View items in your shopping cart.</p>
+                        <span class="btn btn-light btn-sm mt-2">Checkout</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Products -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <a href="@Url.Action("Index", "Products")" class="text-decoration-none">
+                <div class="card text-white h-100 overlay-card">
+                    <img src="~/images/product.jpg" class="card-img" alt="Products" />
+                    <div class="card-img-overlay d-flex flex-column justify-content-end p-4 overlay-gradient">
+                        <h3 class="card-title fw-bold">🛍️ Products</h3>
+                        <p class="card-text">Browse all available items.</p>
+                        <span class="btn btn-light btn-sm mt-2">Shop</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<style>
+    .overlay-card {
+        border-radius: 15px;
+        overflow: hidden;
+        cursor: pointer;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .overlay-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+
+    .card-img {
+        object-fit: cover;
+        height: 250px;
+        width: 100%;
+        filter: brightness(0.75);
+        transition: filter 0.3s ease;
+    }
+
+    .overlay-card:hover .card-img {
+        filter: brightness(0.6);
+    }
+
+    .overlay-gradient {
+        background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.65) 100%);
+        border-radius: 0 0 15px 15px;
+    }
+
+    .card-title, .card-text {
+        text-shadow: 0 2px 6px rgba(0,0,0,0.7);
+    }
+
+    .banner-gif {
+        width: 100%;
+        max-height: 200px; 
+        object-fit: contain; /* show entire gif without cropping */
+    }
+</style>
