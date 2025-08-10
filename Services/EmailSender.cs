@@ -19,8 +19,6 @@ namespace FairyTail.Services
         public async Task SendEmailAsync(string email, string subject, string htmlMessage) 
         {
 
-            Console.WriteLine("send mail");
-
             var mail = "royuiestore@gmail.com";
             var pw = "ersq orwm tdin sdyt";
             using var smtpClient = new SmtpClient("smtp.gmail.com", 587)
@@ -28,11 +26,6 @@ namespace FairyTail.Services
                 EnableSsl = true,
                 Credentials = new NetworkCredential(mail, pw)
             };
-
-            Console.WriteLine("mail check 1");
-
-            await smtpClient.SendMailAsync(new MailMessage(from: mail, to: email, subject, "helloo"));
-
 
             var mailMessage = new MailMessage
             {
