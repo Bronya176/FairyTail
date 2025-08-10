@@ -46,35 +46,7 @@ namespace FairyTail.Data
                 new SubCategory { Id = 10, Name = "Limited Time Offers", CategoryId = 4 }
             );
 
-            modelBuilder.Entity<Product>().HasData(
-                new Product
-                {
-                    Id = 1,
-                    Name = "Y2K Tank Top",
-                    Description = "Trendy girlies caught in 2K.",
-                    Price = 25,
-                    ImagePath = "Tank1.jpeg",
-                    SubCategoryId = 7
-                },
-                new Product
-                {
-                    Id = 2,
-                    Name = "Cutie Pookie",
-                    Description = "Cute cropped tank in soft cotton.",
-                    Price = 25,
-                    ImagePath = "Tank2.jpeg",
-                    SubCategoryId = 7
-                },
-                new Product
-                {
-                    Id = 3,
-                    Name = "Summer Sun",
-                    Description = "Bright tank top perfect for the beach girlies.",
-                    Price = 25,
-                    ImagePath = "Tank4.jpeg",
-                    SubCategoryId = 7
-                }
-            );
+          
         }
     }
 }
